@@ -1,0 +1,270 @@
+/* TechFX Design System — Colors + Type tokens */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/SpaceGrotesk-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/SpaceGrotesk-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/SpaceGrotesk-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/SpaceGrotesk-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("fonts/WorkSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Work Sans";
+  src: url("fonts/WorkSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Work Sans";
+  src: url("fonts/WorkSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Work Sans";
+  src: url("fonts/WorkSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Work Sans";
+  src: url("fonts/WorkSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* ─────────── BRAND CORE ─────────── */
+  --brand-violet-900: #07020F;     /* near-black background */
+  --brand-violet-950: #0D041C;     /* deep violet/near-black */
+  --brand-violet-900b: #1C073D;    /* brand deep violet (primary dark) */
+  --brand-violet-800: #380E7A;     /* violet, shape fills */
+  --brand-violet-700: #461199;     /* violet accent (logo mark, solid buttons) */
+  --brand-violet-200: #D5C3F1;     /* light violet — secondary surfaces */
+  --brand-violet-100: #E5D7FB;     /* lighter violet — tints on dark */
+  --brand-violet-50:  #F4EBFF;     /* palest violet — subtle fills */
+
+  --brand-mint-500:   #12E999;     /* signature mint-green — logo glow + accents */
+  --brand-mint-400:   #41EDAD;     /* mint secondary */
+  --brand-mint-200:   #B8F8E0;     /* pale mint stroke */
+  --brand-mint-700:   #0B8C5C;     /* deep mint for AA on light */
+
+  /* ─────────── NEUTRALS (from Figma) ─────────── */
+  --neutral-900: #101828;
+  --neutral-800: #1D2939;
+  --neutral-700: #344054;
+  --neutral-600: #475467;
+  --neutral-500: #667085;
+  --neutral-400: #98A2B3;
+  --neutral-300: #D0D5DD;
+  --neutral-200: #E4E7EC;
+  --neutral-100: #F2F4F7;
+  --neutral-50:  #F9FAFB;
+  --white: #FFFFFF;
+  --black: #000000;
+
+  /* ─────────── SEMANTIC ─────────── */
+  --success: #12E999;
+  --success-fg: #0B8C5C;
+  --error: #F04438;
+  --warning: #F79009;
+  --info: #0033CC;
+
+  /* ─────────── BACKGROUNDS ─────────── */
+  --bg-dark: var(--brand-violet-950);
+  --bg-dark-gradient: radial-gradient(120% 80% at 50% 0%, #1C073D 0%, #0D041C 60%, #07020F 100%);
+  --bg-light: var(--white);
+  --bg-light-tint: var(--brand-violet-50);
+  --bg-card: var(--white);
+
+  /* ─────────── FOREGROUNDS ─────────── */
+  --fg-on-dark-1: #FFFFFF;
+  --fg-on-dark-2: rgba(255,255,255,0.72);
+  --fg-on-dark-3: rgba(255,255,255,0.48);
+  --fg-on-light-1: var(--brand-violet-900b);   /* headings on light */
+  --fg-on-light-2: var(--neutral-700);
+  --fg-on-light-3: var(--neutral-500);
+
+  /* ─────────── BORDERS ─────────── */
+  --border-hairline: rgba(244,235,255,0.12);
+  --border-soft: rgba(181,156,222,0.2);
+  --border-on-light: var(--neutral-200);
+  --border-strong: var(--neutral-300);
+
+  /* ─────────── TYPE FAMILIES ─────────── */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* ─────────── TYPE SCALE ─────────── */
+  --fs-display-1: 96px;
+  --fs-display-2: 72px;
+  --fs-display-3: 56px;
+  --fs-h1: 48px;
+  --fs-h2: 36px;
+  --fs-h3: 28px;
+  --fs-h4: 22px;
+  --fs-lg: 18px;
+  --fs-md: 16px;
+  --fs-sm: 14px;
+  --fs-xs: 12px;
+
+  --lh-tight: 1.05;
+  --lh-snug: 1.15;
+  --lh-normal: 1.4;
+  --lh-relaxed: 1.6;
+
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.04em;
+
+  /* ─────────── RADII ─────────── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --radius-card: 20px;
+
+  /* ─────────── SPACING ─────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* ─────────── SHADOWS ─────────── */
+  --shadow-xs: 0 1px 2px rgba(16,24,40,0.04);
+  --shadow-sm: 0 2px 4px rgba(16,24,40,0.04), 0 1px 2px rgba(16,24,40,0.03);
+  --shadow-md: 0 6px 16px rgba(16,24,40,0.06), 0 2px 6px rgba(16,24,40,0.04);
+  --shadow-lg: 0 24px 48px -12px rgba(16,24,40,0.18);
+  --shadow-mint-glow: 0 0 0 6px rgba(18,233,153,0.14), 0 12px 32px rgba(18,233,153,0.18);
+  --shadow-violet-glow: 0 24px 48px -12px rgba(70,17,153,0.35);
+
+  /* ─────────── MOTION ─────────── */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+  --dur-slow: 420ms;
+}
+
+/* ─────────── SEMANTIC TEXT CLASSES ─────────── */
+
+.display-1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-display-1);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+.display-2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-display-2);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+.display-3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-display-3);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-tight);
+}
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-tight);
+}
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-tight);
+}
+h3, .h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-snug);
+}
+h4, .h4 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-h4);
+  line-height: var(--lh-normal);
+}
+p, .body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-md);
+  line-height: var(--lh-relaxed);
+  color: var(--fg-on-light-2);
+}
+.body-lg {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-relaxed);
+}
+.body-sm {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+}
+.eyebrow {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: var(--fs-sm);
+  letter-spacing: var(--ls-wide);
+  text-transform: none; /* brand does NOT uppercase eyebrows */
+}
+.caption {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-xs);
+  color: var(--fg-on-light-3);
+}
+code, .mono {
+  font-family: "Space Grotesk", ui-monospace, monospace;
+  font-weight: 500;
+}
